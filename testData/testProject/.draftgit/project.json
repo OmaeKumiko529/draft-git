@@ -1,0 +1,30 @@
+{
+  "name": "testProject",
+  "version": "0.0.1",
+  "class": [
+    {
+      "name": "resource",
+      "src": "/resource.json"
+    },
+    {
+      "name": "file",
+      "src": "/files.json"
+    },
+    {
+      "name": "noun",
+      "src": "/Noun.dg"
+    },
+    {
+      "name": "block",
+      "src": "/Block.dg"
+    },
+    {
+      "name": "token",
+      "src": "/Token.dg"
+    },
+    {
+      "name": "mods",
+      "src": "/mods/mods.json"
+    }
+  ]
+}

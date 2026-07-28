@@ -1,0 +1,158 @@
+/*****************************************************************************
+ * MapleMono NF-CN 中文开发文本
+ *
+ * 使用字体: font-family: "MapleMono";
+ * 使用方式：normal, bold, italic 等均通过 font-weight / font-style 自动匹配
+ *****************************************************************************/
+
+/* --------------------------------------------------------------------------
+   MapleMono - Thin (100)
+   ------------------------------------------------------------------------- */
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-Thin.ttf");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-ThinItalic.ttf");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   MapleMono - ExtraLight (200)
+   ------------------------------------------------------------------------- */
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-ExtraLight.ttf");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-ExtraLightItalic.ttf");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   MapleMono - Light (300)
+   ------------------------------------------------------------------------- */
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-Light.ttf");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-LightItalic.ttf");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   MapleMono - Regular (400)
+   ------------------------------------------------------------------------- */
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-Italic.ttf");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   MapleMono - Medium (500)
+   ------------------------------------------------------------------------- */
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-Medium.ttf");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-MediumItalic.ttf");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   MapleMono - SemiBold (600)
+   ------------------------------------------------------------------------- */
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-SemiBold.ttf");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-SemiBoldItalic.ttf");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   MapleMono - Bold (700)
+   ------------------------------------------------------------------------ */
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-Bold.ttf");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-BoldItalic.ttf");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   MapleMono - ExtraBold (800)
+   ------------------------------------------------------------------------- */
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-ExtraBold.ttf");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MapleMono";
+  src: url("/MapleMono-NF-CN-ExtraBoldItalic.ttf");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,371 @@
+{
+  "block": [
+    {
+      "content": "古格拉德城邦制度是以雄辩、逻辑闻名的政治制度。古格拉德城邦制度设立公民团，讨论城邦事宜与决定城邦方向。在立法或司法过程中，反对者有权对任何条目提出质疑，并与法官或其他支持者辩论。辩论完毕，由现场的民众记名投票，票数多的提案成为法条或者是判决结果。这种古老的直接民主制度被认为是现代数字民主制度的起源。",
+      "type": "text",
+      "id": "85bb8e8bc69c0c03",
+      "occurrences": [
+        {
+          "id": 0,
+          "tokenId": "4e494524"
+        },
+        {
+          "id": 1,
+          "tokenId": "91c719dc"
+        },
+        {
+          "id": 2,
+          "tokenId": "c3eedf2b"
+        },
+        {
+          "id": 3,
+          "tokenId": "6722f3d7"
+        },
+        {
+          "id": 4,
+          "tokenId": "b5141d3d"
+        },
+        {
+          "id": 5,
+          "tokenId": "09680c3f"
+        },
+        {
+          "id": 6,
+          "tokenId": "b846bcc5"
+        },
+        {
+          "id": 7,
+          "tokenId": "c4a40ea8"
+        },
+        {
+          "id": 8,
+          "tokenId": "c735ed09"
+        },
+        {
+          "id": 9,
+          "tokenId": "67052fbf"
+        },
+        {
+          "id": 10,
+          "tokenId": "8af2350c"
+        },
+        {
+          "id": 11,
+          "tokenId": "50eccbd0"
+        },
+        {
+          "id": 12,
+          "tokenId": "6722f3d7"
+        },
+        {
+          "id": 13,
+          "tokenId": "eb0d5884"
+        },
+        {
+          "id": 14,
+          "tokenId": "4e494524"
+        },
+        {
+          "id": 15,
+          "tokenId": "91c719dc"
+        },
+        {
+          "id": 16,
+          "tokenId": "c3eedf2b"
+        },
+        {
+          "id": 17,
+          "tokenId": "6722f3d7"
+        },
+        {
+          "id": 18,
+          "tokenId": "8584d87e"
+        },
+        {
+          "id": 19,
+          "tokenId": "6887fc42"
+        },
+        {
+          "id": 20,
+          "tokenId": "0b301faf"
+        },
+        {
+          "id": 21,
+          "tokenId": "ad9464da"
+        },
+        {
+          "id": 22,
+          "tokenId": "3cef912c"
+        },
+        {
+          "id": 23,
+          "tokenId": "c3eedf2b"
+        },
+        {
+          "id": 24,
+          "tokenId": "997a34c1"
+        },
+        {
+          "id": 25,
+          "tokenId": "de1d5dd0"
+        },
+        {
+          "id": 26,
+          "tokenId": "f4aafaba"
+        },
+        {
+          "id": 27,
+          "tokenId": "c3eedf2b"
+        },
+        {
+          "id": 28,
+          "tokenId": "1121471a"
+        },
+        {
+          "id": 29,
+          "tokenId": "eb0d5884"
+        },
+        {
+          "id": 30,
+          "tokenId": "12404a0b"
+        },
+        {
+          "id": 31,
+          "tokenId": "23145a15"
+        },
+        {
+          "id": 32,
+          "tokenId": "a2123d69"
+        },
+        {
+          "id": 33,
+          "tokenId": "d51fd01f"
+        },
+        {
+          "id": 34,
+          "tokenId": "15b18a0a"
+        },
+        {
+          "id": 35,
+          "tokenId": "a567bdaa"
+        },
+        {
+          "id": 36,
+          "tokenId": "ad9464da"
+        },
+        {
+          "id": 37,
+          "tokenId": "310a6b26"
+        },
+        {
+          "id": 38,
+          "tokenId": "6f1b3568"
+        },
+        {
+          "id": 39,
+          "tokenId": "74570c72"
+        },
+        {
+          "id": 40,
+          "tokenId": "7e798a2a"
+        },
+        {
+          "id": 41,
+          "tokenId": "fee60ae5"
+        },
+        {
+          "id": 42,
+          "tokenId": "d02ae045"
+        },
+        {
+          "id": 43,
+          "tokenId": "07bf038d"
+        },
+        {
+          "id": 44,
+          "tokenId": "ad9464da"
+        },
+        {
+          "id": 45,
+          "tokenId": "2f4b6032"
+        },
+        {
+          "id": 46,
+          "tokenId": "de1d5dd0"
+        },
+        {
+          "id": 47,
+          "tokenId": "dbfe337c"
+        },
+        {
+          "id": 48,
+          "tokenId": "a2123d69"
+        },
+        {
+          "id": 49,
+          "tokenId": "d2909f16"
+        },
+        {
+          "id": 50,
+          "tokenId": "bdeb6807"
+        },
+        {
+          "id": 51,
+          "tokenId": "4bde4a82"
+        },
+        {
+          "id": 52,
+          "tokenId": "eb0d5884"
+        },
+        {
+          "id": 53,
+          "tokenId": "4bde4a82"
+        },
+        {
+          "id": 54,
+          "tokenId": "7aa96dac"
+        },
+        {
+          "id": 55,
+          "tokenId": "ad9464da"
+        },
+        {
+          "id": 56,
+          "tokenId": "708712e5"
+        },
+        {
+          "id": 57,
+          "tokenId": "edadda6b"
+        },
+        {
+          "id": 58,
+          "tokenId": "8af2350c"
+        },
+        {
+          "id": 59,
+          "tokenId": "f2c40a6c"
+        },
+        {
+          "id": 60,
+          "tokenId": "fa2d33cc"
+        },
+        {
+          "id": 61,
+          "tokenId": "ad9464da"
+        },
+        {
+          "id": 62,
+          "tokenId": "1c31b866"
+        },
+        {
+          "id": 63,
+          "tokenId": "1940119f"
+        },
+        {
+          "id": 64,
+          "tokenId": "8af2350c"
+        },
+        {
+          "id": 65,
+          "tokenId": "46adc497"
+        },
+        {
+          "id": 66,
+          "tokenId": "a315d675"
+        },
+        {
+          "id": 67,
+          "tokenId": "c82e0431"
+        },
+        {
+          "id": 68,
+          "tokenId": "f004f1d8"
+        },
+        {
+          "id": 69,
+          "tokenId": "5b7bbecf"
+        },
+        {
+          "id": 70,
+          "tokenId": "b5141d3d"
+        },
+        {
+          "id": 71,
+          "tokenId": "f08dda24"
+        },
+        {
+          "id": 72,
+          "tokenId": "bb7ef734"
+        },
+        {
+          "id": 73,
+          "tokenId": "eb0d5884"
+        },
+        {
+          "id": 74,
+          "tokenId": "66fc1a00"
+        },
+        {
+          "id": 75,
+          "tokenId": "c61422ee"
+        },
+        {
+          "id": 76,
+          "tokenId": "8af2350c"
+        },
+        {
+          "id": 77,
+          "tokenId": "3f995fd2"
+        },
+        {
+          "id": 78,
+          "tokenId": "012caf1f"
+        },
+        {
+          "id": 79,
+          "tokenId": "6722f3d7"
+        },
+        {
+          "id": 80,
+          "tokenId": "47cc8021"
+        },
+        {
+          "id": 81,
+          "tokenId": "31e43519"
+        },
+        {
+          "id": 82,
+          "tokenId": "b5141d3d"
+        },
+        {
+          "id": 83,
+          "tokenId": "dc7063db"
+        },
+        {
+          "id": 84,
+          "tokenId": "c16ec927"
+        },
+        {
+          "id": 85,
+          "tokenId": "012caf1f"
+        },
+        {
+          "id": 86,
+          "tokenId": "6722f3d7"
+        },
+        {
+          "id": 87,
+          "tokenId": "8af2350c"
+        },
+        {
+          "id": 88,
+          "tokenId": "b508faad"
+        },
+        {
+          "id": 89,
+          "tokenId": "eb0d5884"
+        }
+      ]
+    }
+  ]
+}

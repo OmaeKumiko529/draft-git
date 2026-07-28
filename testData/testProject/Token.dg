@@ -1,0 +1,319 @@
+{
+  "token": [
+    {
+      "text": "古",
+      "id": "4e494524",
+      "tag": "common"
+    },
+    {
+      "text": "格拉德",
+      "id": "91c719dc",
+      "tag": "common"
+    },
+    {
+      "text": "城邦",
+      "id": "c3eedf2b",
+      "tag": "common"
+    },
+    {
+      "text": "制度",
+      "id": "6722f3d7",
+      "tag": "common"
+    },
+    {
+      "text": "是",
+      "id": "b5141d3d",
+      "tag": "common"
+    },
+    {
+      "text": "以",
+      "id": "09680c3f",
+      "tag": "common"
+    },
+    {
+      "text": "雄辩",
+      "id": "b846bcc5",
+      "tag": "common"
+    },
+    {
+      "text": "、",
+      "id": "c4a40ea8",
+      "tag": "common"
+    },
+    {
+      "text": "逻辑",
+      "id": "c735ed09",
+      "tag": "common"
+    },
+    {
+      "text": "闻名",
+      "id": "67052fbf",
+      "tag": "common"
+    },
+    {
+      "text": "的",
+      "id": "8af2350c",
+      "tag": "common"
+    },
+    {
+      "text": "政治",
+      "id": "50eccbd0",
+      "tag": "common"
+    },
+    {
+      "text": "。",
+      "id": "eb0d5884",
+      "tag": "common"
+    },
+    {
+      "text": "设立",
+      "id": "8584d87e",
+      "tag": "common"
+    },
+    {
+      "text": "公民",
+      "id": "6887fc42",
+      "tag": "common"
+    },
+    {
+      "text": "团",
+      "id": "0b301faf",
+      "tag": "common"
+    },
+    {
+      "text": "，",
+      "id": "ad9464da",
+      "tag": "common"
+    },
+    {
+      "text": "讨论",
+      "id": "3cef912c",
+      "tag": "common"
+    },
+    {
+      "text": "事宜",
+      "id": "997a34c1",
+      "tag": "common"
+    },
+    {
+      "text": "与",
+      "id": "de1d5dd0",
+      "tag": "common"
+    },
+    {
+      "text": "决定",
+      "id": "f4aafaba",
+      "tag": "common"
+    },
+    {
+      "text": "方向",
+      "id": "1121471a",
+      "tag": "common"
+    },
+    {
+      "text": "在",
+      "id": "12404a0b",
+      "tag": "common"
+    },
+    {
+      "text": "立法",
+      "id": "23145a15",
+      "tag": "common"
+    },
+    {
+      "text": "或",
+      "id": "a2123d69",
+      "tag": "common"
+    },
+    {
+      "text": "司法",
+      "id": "d51fd01f",
+      "tag": "common"
+    },
+    {
+      "text": "过程",
+      "id": "15b18a0a",
+      "tag": "common"
+    },
+    {
+      "text": "中",
+      "id": "a567bdaa",
+      "tag": "common"
+    },
+    {
+      "text": "反对者",
+      "id": "310a6b26",
+      "tag": "common"
+    },
+    {
+      "text": "有权",
+      "id": "6f1b3568",
+      "tag": "common"
+    },
+    {
+      "text": "对",
+      "id": "74570c72",
+      "tag": "common"
+    },
+    {
+      "text": "任何",
+      "id": "7e798a2a",
+      "tag": "common"
+    },
+    {
+      "text": "条目",
+      "id": "fee60ae5",
+      "tag": "common"
+    },
+    {
+      "text": "提出",
+      "id": "d02ae045",
+      "tag": "common"
+    },
+    {
+      "text": "质疑",
+      "id": "07bf038d",
+      "tag": "common"
+    },
+    {
+      "text": "并",
+      "id": "2f4b6032",
+      "tag": "common"
+    },
+    {
+      "text": "法官",
+      "id": "dbfe337c",
+      "tag": "common"
+    },
+    {
+      "text": "其他",
+      "id": "d2909f16",
+      "tag": "common"
+    },
+    {
+      "text": "支持者",
+      "id": "bdeb6807",
+      "tag": "common"
+    },
+    {
+      "text": "辩论",
+      "id": "4bde4a82",
+      "tag": "common"
+    },
+    {
+      "text": "完毕",
+      "id": "7aa96dac",
+      "tag": "common"
+    },
+    {
+      "text": "由",
+      "id": "708712e5",
+      "tag": "common"
+    },
+    {
+      "text": "现场",
+      "id": "edadda6b",
+      "tag": "common"
+    },
+    {
+      "text": "民众",
+      "id": "f2c40a6c",
+      "tag": "common"
+    },
+    {
+      "text": "记名投票",
+      "id": "fa2d33cc",
+      "tag": "common"
+    },
+    {
+      "text": "票数",
+      "id": "1c31b866",
+      "tag": "common"
+    },
+    {
+      "text": "多",
+      "id": "1940119f",
+      "tag": "common"
+    },
+    {
+      "text": "提案",
+      "id": "46adc497",
+      "tag": "common"
+    },
+    {
+      "text": "成为",
+      "id": "a315d675",
+      "tag": "common"
+    },
+    {
+      "text": "法",
+      "id": "c82e0431",
+      "tag": "common"
+    },
+    {
+      "text": "条",
+      "id": "f004f1d8",
+      "tag": "common"
+    },
+    {
+      "text": "或者",
+      "id": "5b7bbecf",
+      "tag": "common"
+    },
+    {
+      "text": "判决",
+      "id": "f08dda24",
+      "tag": "common"
+    },
+    {
+      "text": "结果",
+      "id": "bb7ef734",
+      "tag": "common"
+    },
+    {
+      "text": "这种",
+      "id": "66fc1a00",
+      "tag": "common"
+    },
+    {
+      "text": "古老",
+      "id": "c61422ee",
+      "tag": "common"
+    },
+    {
+      "text": "直接",
+      "id": "3f995fd2",
+      "tag": "common"
+    },
+    {
+      "text": "民主",
+      "id": "012caf1f",
+      "tag": "common"
+    },
+    {
+      "text": "被",
+      "id": "47cc8021",
+      "tag": "common"
+    },
+    {
+      "text": "认为",
+      "id": "31e43519",
+      "tag": "common"
+    },
+    {
+      "text": "现代",
+      "id": "dc7063db",
+      "tag": "common"
+    },
+    {
+      "text": "数字",
+      "id": "c16ec927",
+      "tag": "common"
+    },
+    {
+      "text": "起源",
+      "id": "b508faad",
+      "tag": "common"
+    }
+  ]
+}
