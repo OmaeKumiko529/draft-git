@@ -64,8 +64,6 @@ export class ClassResolver {
   /** Noun 数据池：nounText → NounEntry */
   private nounEntries = new Map<string, NounEntry>()
 
-  // ── 类注册 ──────────────────────────────────────
-
   /** 从 project.json 的 class 数组注册所有类 */
   registerClasses(classes: ClassRegistration[]): void {
     for (const cls of classes) {
@@ -82,8 +80,6 @@ export class ClassResolver {
   getAllClasses(): ClassRegistration[] {
     return Array.from(this.classes.values())
   }
-
-  // ── 数据注入 ────────────────────────────────────
 
   /** 注入资源列表 */
   setResources(entries: ResourceEntry[]): void {
@@ -108,8 +104,6 @@ export class ClassResolver {
     this.nounEntries.clear()
     for (const n of nouns) this.nounEntries.set(n.text, n)
   }
-
-  // ── 引用解析 ────────────────────────────────────
 
   /**
    * 完整解析一个类引用，返回具体数据
@@ -163,5 +157,4 @@ export class ClassResolver {
   }
 }
 
-/** 全局单例 */
 export const classResolver = new ClassResolver()

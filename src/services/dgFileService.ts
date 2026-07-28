@@ -12,7 +12,6 @@ import type {
  * 本服务只负责 **数据结构的序列化与反序列化**。
  */
 export class DgFileService {
-  // ── Token.dg ────────────────────────────────────
 
   /** 反序列化 Token.dg 内容 → Token[] */
   parseTokens(json: string): Token[] {
@@ -26,8 +25,6 @@ export class DgFileService {
     return JSON.stringify(file, null, 2)
   }
 
-  // ── Block.dg ────────────────────────────────────
-
   /** 反序列化 Block.dg 内容 → Block[] */
   parseBlocks(json: string): Block[] {
     const file = JSON.parse(json) as BlockFile
@@ -39,8 +36,6 @@ export class DgFileService {
     const file: BlockFile = { block: blocks }
     return JSON.stringify(file, null, 2)
   }
-
-  // ── Noun.dg ─────────────────────────────────────
 
   /** 反序列化 Noun.dg 内容 → NounEntry[] */
   parseNouns(json: string): NounEntry[] {
@@ -54,8 +49,6 @@ export class DgFileService {
     return JSON.stringify(file, null, 2)
   }
 
-  // ── 布局 .dg 文件 ───────────────────────────────
-
   /** 反序列化布局 .dg 文件 → DgFile */
   parseDgFile(json: string): DgFile {
     return JSON.parse(json) as DgFile
@@ -65,8 +58,6 @@ export class DgFileService {
   stringifyDgFile(dgFile: DgFile): string {
     return JSON.stringify(dgFile, null, 2)
   }
-
-  // ── project.json ────────────────────────────────
 
   /** 反序列化 project.json */
   parseProjectConfig(json: string): ProjectConfig {
@@ -78,8 +69,6 @@ export class DgFileService {
     return JSON.stringify(config, null, 2)
   }
 
-  // ── files.json ──────────────────────────────────
-
   /** 反序列化 files.json */
   parseFileIndex(json: string): FileIndex {
     return JSON.parse(json) as FileIndex
@@ -90,8 +79,6 @@ export class DgFileService {
     return JSON.stringify(index, null, 2)
   }
 
-  // ── resource.json ───────────────────────────────
-
   /** 反序列化 resource.json */
   parseResourceIndex(json: string): ResourceIndex {
     return JSON.parse(json) as ResourceIndex
@@ -101,8 +88,6 @@ export class DgFileService {
   stringifyResourceIndex(index: ResourceIndex): string {
     return JSON.stringify(index, null, 2)
   }
-
-  // ── history.json ────────────────────────────────
 
   /** 反序列化 history.json */
   parseHistoryIndex(json: string): HistoryIndex {
@@ -115,5 +100,4 @@ export class DgFileService {
   }
 }
 
-/** 全局单例 */
 export const dgFileService = new DgFileService()

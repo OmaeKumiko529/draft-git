@@ -22,8 +22,6 @@ export class Tokenizer {
     this.baseUrl = baseUrl
   }
 
-  // ────────────────────── 内部请求方法 ──────────────────────
-
   private async request<T>(method: string, body: Record<string, unknown>): Promise<T> {
     const response = await fetch(`${this.baseUrl}/${method}`, {
       method: 'POST',
@@ -36,8 +34,6 @@ export class Tokenizer {
     }
     return json.data as T
   }
-
-  // ────────────────────── 公开 API ──────────────────────
 
   /** 载入词典（自动载入默认词典，可传入自定义配置） */
   async load(options?: LoadOptions): Promise<boolean> {
@@ -95,5 +91,4 @@ export class Tokenizer {
   }
 }
 
-/** 全局单例 —— 日常使用直接 import 此实例 */
 export const tokenizer = new Tokenizer()

@@ -1,4 +1,4 @@
-﻿import type { Plugin, ViteDevServer } from 'vite'
+import type { Plugin, ViteDevServer } from 'vite'
 import nodejieba from 'nodejieba'
 import type { LoadOptions } from './types'
 import fs from 'fs'

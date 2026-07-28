@@ -34,8 +34,6 @@ export class ProjectService {
   private chk() { if (typeof window.showDirectoryPicker !== 'function') throw new Error('Need File System Access API (Chrome/Edge)') }
   private chkH() { if (!this.h) throw new Error('Project not open') }
 
-
-
   async createProject(name: string): Promise<boolean> {
     this.chk()
     try {
@@ -81,7 +79,6 @@ export class ProjectService {
     try { resourceService.load(await this.rJ<ResourceIndex>('.draftgit/resource.json')) } catch { /* */ }
   }
 
-
   async wJ(path: string, data: unknown): Promise<void> {
     await this.wS(path, JSON.stringify(data, null, 2))
   }
@@ -110,7 +107,6 @@ export class ProjectService {
     try { await this.rS(path); return true } catch { return false }
   }
 
-
   async buildFileTree(dh?: FileSystemDirectoryHandle, base = ''): Promise<ProjectTreeNode[]> {
     const h = dh ?? this.h
     if (!h) return []
@@ -126,7 +122,6 @@ export class ProjectService {
     }
     return nodes.sort((a, b) => a.type !== b.type ? (a.type === 'directory' ? -1 : 1) : a.name.localeCompare(b.name))
   }
-
 
   async saveTokens(v: Token[]): Promise<void> {
     this._tokens = v; classResolver.setTokens(v); await this.wS('Token.dg', dgFileService.stringifyTokens(v))

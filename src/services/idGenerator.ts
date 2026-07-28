@@ -1,4 +1,4 @@
-﻿/**
+/**
  * ID 生成器 —— 使用 Web Crypto API 计算 SHA-256 哈希
  *
  * Token.id = SHA-256(text) 前 8 位

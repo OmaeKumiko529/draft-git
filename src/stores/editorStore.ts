@@ -37,8 +37,6 @@ export const useEditorStore = defineStore('editor', () => {
     return b
   })
 
-  // ── 分词 ────────────────────────────────────────
-
   let tokId = 0
 
   async function doTokenize(text: string): Promise<void> {
@@ -61,8 +59,6 @@ export const useEditorStore = defineStore('editor', () => {
     } catch (e) { console.error('Tokenize error:', e) }
     finally { isTokenizing.value = false }
   }
-
-  // ── 文件操作 ────────────────────────────────────
 
   /** 打开项目中的文件进行编辑 */
   async function openFile(path: string, origin?: string): Promise<void> {

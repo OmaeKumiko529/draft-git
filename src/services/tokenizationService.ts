@@ -46,10 +46,6 @@ export async function tokenize(text: string): Promise<TokenizationResult> {
 }
 
 /**
- * 将 Token 列表封装为一个 Block
- * 自动生成 occurrences 引用
- */
-/**
  * 将文本按段落拆分为多个 Block（一个段落 = 一个块）
  *
  * 「单个类型的数据成为一个块。例如：无换行的文本」

@@ -8,7 +8,7 @@
 </template>
 
 <style>
-/* 全局重置 */
+
 * {
   margin: 0;
   padding: 0;

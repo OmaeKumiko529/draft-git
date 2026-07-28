@@ -13,8 +13,6 @@ import { classResolver } from './classResolver'
 export class ResourceService {
   private entries = new Map<string, ResourceEntry>()
 
-  // ── 初始化 ──────────────────────────────────────
-
   /** 从 ResourceIndex 加载资源列表 */
   load(index: ResourceIndex): void {
     this.entries.clear()
@@ -29,8 +27,6 @@ export class ResourceService {
     this.entries.clear()
     classResolver.setResources([])
   }
-
-  // ── CRUD ────────────────────────────────────────
 
   /** 添加或更新一个资源 */
   add(entry: ResourceEntry): void {
@@ -60,8 +56,6 @@ export class ResourceService {
     return this.entries.has(name)
   }
 
-  // ── 序列化 ──────────────────────────────────────
-
   /** 序列化为 ResourceIndex */
   toIndex(): ResourceIndex {
     return { resource: this.getAll() }
@@ -73,5 +67,4 @@ export class ResourceService {
   }
 }
 
-/** 全局单例 */
 export const resourceService = new ResourceService()

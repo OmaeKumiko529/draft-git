@@ -2,14 +2,12 @@
 import { ref, computed } from 'vue'
 import { tokenizer } from '@/API/tokenizerAPI'
 
-// ── 响应式状态 ────────────────────────────────────────
 const inputText = ref('南京市长江大桥')
 const resultText = ref('')
 const selectedMode = ref('cut')
 const extraParam = ref('')
 const isProcessing = ref(false)
 
-// ── 分词模式选项 ─────────────────────────────────────
 const modeOptions = [
   { value: 'cut', label: '默认分词 (cut)' },
   { value: 'cutHMM', label: 'HMM 模型 (cutHMM)' },
@@ -56,7 +54,6 @@ const extraParamPlaceholder = computed(() => {
   }
 })
 
-// ── 执行分词 ──────────────────────────────────────────
 async function execute() {
   if (!inputText.value.trim()) {
     resultText.value = '(请输入文本)'
@@ -118,7 +115,6 @@ async function execute() {
   }
 }
 
-// ── 结果格式化 ────────────────────────────────────────
 function formatResult(result: unknown, mode: string): string {
   if (result === null || result === undefined) return '(无结果)'
   if (Array.isArray(result)) {
@@ -212,7 +208,6 @@ function formatResult(result: unknown, mode: string): string {
   color: #1a1a2e;
 }
 
-/* ── 控制栏 ── */
 .controls {
   display: flex;
   flex-wrap: wrap;
@@ -274,7 +269,6 @@ function formatResult(result: unknown, mode: string): string {
   cursor: not-allowed;
 }
 
-/* ── 双栏面板 ── */
 .panels {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -330,5 +324,4 @@ function formatResult(result: unknown, mode: string): string {
   color: #94a3b8;
 }
 </style>
-
 
